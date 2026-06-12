@@ -1,32 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Star Wars Scroller</title>
-    <link href="style.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Wars - Dia dos Namorados</title>
+  <link href="style.css" rel="stylesheet">
 </head>
-<body>
-    <section class="intro">
-        A long time ago, in a galaxy far,<br> far away....
-    </section>
-    <section class="logo">
-        <img src="logo.png" alt="DevDrawer Star Wars Scroll Screen Mockup">
-    </section>
-    <div id="scroller">
-        <div id="content">
-            <p id="title">Episode LXI</p>
-            <p id="subtitle">DevDrawer missed May the 4th</p>
-            <br>
-            <p>The DevDrawer was inspired to create something for nerds and geeks alike but unfortunately he missed his own deadline to create something for the day in honor of Star Wars. This episode is to help fix that. So, let's get started.</p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. </p>
-            <p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. </p>
-            <p>Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam nec ante. Sed lacinia, urna non tincidunt mattis, tortor neque adipiscing diam, a cursus ipsum ante quis turpis. Nulla facilisi. Ut fringilla. Suspendisse potenti. Nunc feugiat mi a tellus consequat imperdiet. Vestibulum sapien. Proin quam. </p>
-            <p>Etiam ultrices. Suspendisse in justo eu magna luctus suscipit. Sed lectus. Integer euismod lacus luctus magna. Quisque cursus, metus vitae pharetra auctor, sem massa mattis sem, at interdum magna augue eget diam. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Morbi lacinia molestie dui. Praesent blandit dolor. Sed non quam. In vel mi sit amet augue congue elementum. Morbi in ipsum sit amet pede facilisis laoreet. Donec lacus nunc, viverra nec, blandit vel, egestas et, augue. Vestibulum tincidunt malesuada tellus. </p>
-            <p>Ut ultrices ultrices enim. Curabitur sit amet mauris. Morbi in dui quis est pulvinar ullamcorper. Nulla facilisi. Integer lacinia sollicitudin massa. Cras metus. Sed aliquet risus a tortor. Integer id quam. Morbi mi. Quisque nisl felis, venenatis tristique, dignissim in, ultrices sit amet, augue. Proin sodales libero eget ante. Nulla quam. </p>
-        </div>
+<body class="is-waiting">
+
+  <!-- ===== CONFIGURAÇÕES ===== -->
+  <!-- Altere o valor abaixo (em segundos) para definir quando a música começa -->
+  <!-- 0 = começa imediatamente, 9 = começa junto com o logo, 16 = começa com o texto -->
+  <script>
+    const MUSIC_START_DELAY = 8.5; // segundos
+  </script>
+  <!-- ============================ -->
+
+  <button id="start-experience" type="button" aria-label="Iniciar apresentação">▶</button>
+
+  <audio id="bgMusic" loop preload="auto">
+    <!-- Coloque o caminho do seu arquivo de áudio abaixo -->
+    <!-- Formatos suportados: .mp3, .ogg, .wav -->
+    <source src="music.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio HTML5.
+  </audio>
+
+  <section class="intro">
+    Há muito tempo, numa galáxia muito,<br>muito distante....
+  </section>
+
+  <section class="logo">
+    <div class="logo-text">
+      <span class="logo-main title">STAR WARS</span>
     </div>
-    <script src="init.js"></script>
+  </section>
+
+  <div id="scroller">
+    <div id="content">
+      <p id="title">Episódio I</p>
+      <p id="subtitle">O Filme Mais Corajoso</p>
+      <br>
+      <p>Em uma noite improvável, dois corações destemidos enfrentaram juntos o terror da cabana amaldiçoada de Para Sempre Medo.</p>
+      <p>Nenhum dos dois queria estar ali. O medo era real. Mas algo maior nasceu naquela escuridão: a certeza de que ao lado certo, até o pior filme do universo se torna inesquecível.</p>
+      <p>Três meses de descobertas, risadas e cumplicidade. Um mês selando o que já era inevitável.</p>
+      <p>Hoje, no primeiro Dia dos Namorados juntos, a aventura ganha uma nova estrada — aberta, livre e percorrida em dupla, com o vento a favor e o futuro pela frente.</p>
+      <p>Que cada curva seja uma história. Que cada parada seja um lar. Que este amor seja tão duradouro quanto aquela noite de terror foi longa.</p>
+      <p>A galáxia inteira pode esperar.</p>
+      <p><strong>Feliz Dia dos Namorados. ❤️</strong></p>
+    </div>
+  </div>
+
+  <section class="final-message">
+    Feliz 1º dia dos namorados
+  </section>
+
+  <script src="init.js"></script>
 </body>
 </html>
