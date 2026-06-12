@@ -1,6 +1,4 @@
-# Star Wars Intro Using HTML, CSS, and JS
-Create the iconic Star Wars intro using HTML, CSS, and JS
+# Star Wars
+Intro star wars temática para o dia 12 de junho de 2026.
 
-All files are included with this project. You can see the full tutorial here: https://youtu.be/zmPvLW3Xza0
-
-![Screenshot of Project](https://github.com/thedevdrawer/star-wars-intro/blob/main/ss.png?raw=true)
+Código base retirado de: https://github.com/thedevdrawer/star-wars-intro/blob/main/ss.png?raw=true
